@@ -1,0 +1,10 @@
+D:\Projects\Sound\WindowsFormsApp2\bin\Release\Ciszreg.exe.config
+D:\Projects\Sound\WindowsFormsApp2\bin\Release\Ciszreg.exe
+D:\Projects\Sound\WindowsFormsApp2\bin\Release\Ciszreg.pdb
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\WindowsFormsApp2.csproj.AssemblyReference.cache
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\WindowsFormsApp2.Form1.resources
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\Ciszreg.Properties.Resources.resources
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\WindowsFormsApp2.csproj.GenerateResource.cache
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\Ciszreg.exe
+D:\Projects\Sound\WindowsFormsApp2\obj\Release\Ciszreg.pdb
